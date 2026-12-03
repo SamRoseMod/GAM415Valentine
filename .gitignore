@@ -1,5 +1,8 @@
 # Visual Studio 2015 user specific files
 .vs/
+Windows/
+**/Binaries/
+**/Intermediate/
 
 # Compiled Object files
 *.slo
@@ -73,3 +76,8 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+Windows/
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
